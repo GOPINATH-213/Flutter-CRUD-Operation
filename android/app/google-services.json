@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "390782565732",
+    "project_id": "authentication-22488",
+    "storage_bucket": "authentication-22488.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390782565732:android:1566cb9e42a21b486f8e71",
+        "android_client_info": {
+          "package_name": "com.example.flutter_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmLWpTfX0Uo5PAxRdayBN-5zIn2mnYs4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390782565732:android:7013e495d6aab5a26f8e71",
+        "android_client_info": {
+          "package_name": "com.example.flutter_try"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmLWpTfX0Uo5PAxRdayBN-5zIn2mnYs4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
